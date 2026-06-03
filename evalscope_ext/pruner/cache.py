@@ -14,7 +14,10 @@ import json
 from pathlib import Path
 from typing import Iterable
 
-from evalscope.constants import DEFAULT_EVALSCOPE_CACHE_DIR
+try:
+    from evalscope.constants import DEFAULT_EVALSCOPE_CACHE_DIR
+except ImportError:  # pruner is usable standalone for offline scripts + tests
+    DEFAULT_EVALSCOPE_CACHE_DIR = str(Path.home() / ".cache" / "evalscope")
 
 
 class KeptIndexCache:
