@@ -37,7 +37,7 @@ include-package-data = true
 
 [tool.setuptools.packages.find]
 where = ["."]
-include = ["evalscope*"]
+include = ["evalscope*", "evalscope_ext*"]
 exclude = ["evalscope.web.node_modules*", "evalscope.web.src*"]
 
 [tool.setuptools.dynamic]
@@ -74,6 +74,7 @@ wmt              = {file = ["evalscope/benchmarks/wmt/requirements.txt"]}
 torgo            = {file = ["evalscope/benchmarks/torgo/requirements.txt"]}
 terminal_bench   = {file = ["evalscope/benchmarks/terminal_bench/requirements.txt"]}
 bfcl             = {file = ["evalscope/benchmarks/bfcl/requirements.txt"]}
+cerebras_pruner  = {file = ["requirements/cerebras_pruner.txt"]}
 all = {file = [
   "requirements/opencompass.txt",
   "requirements/vlmeval.txt",
